@@ -6,11 +6,11 @@ from tqdm import tqdm
 import numpy as np
 import os
 import json
-from .dataset import LiTS
-from .models.ResLKA_Unet import ResLKA_Unet
-from .models.ResNet50_Unet import Resnet50_Unet
-from .loss import *
-from .metric import compute_scores
+from dataset import LiTS
+from models.ResLKA_Unet import ResLKA_Unet
+from models.ResNet50_Unet import Resnet50_Unet
+from loss import *
+from metric import compute_scores
 
 
 def get_args():

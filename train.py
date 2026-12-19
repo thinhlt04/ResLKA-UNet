@@ -1,12 +1,12 @@
-from .models.ResLKA_Unet import ResLKA_Unet
-from .models.ResNet50_Unet import Resnet50_Unet
+from models.ResLKA_Unet import ResLKA_Unet
+from models.ResNet50_Unet import Resnet50_Unet
 from dataset import LiTS
 import torch
 from torch.optim import Adam
 from torch.utils.data import DataLoader
 from torchvision.transforms import ToTensor, Compose
-from .loss import *
-from .metric import compute_scores
+from loss import *
+from metric import compute_scores
 from tqdm import tqdm
 from torch.utils.tensorboard import SummaryWriter
 from torch.optim.lr_scheduler import ExponentialLR
